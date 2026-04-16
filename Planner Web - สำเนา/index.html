@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner AI</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Study Planner AI</h1>
+        <p>วางแผนการเรียนและการส่งงานอย่างมีประสิทธิภาพ</p>
+
+        <div class="form">
+            <label>ชื่อวิชา / งาน</label>
+            <input type="text" id="subject" placeholder="เช่น Software Engineering">
+
+            <label>วันที่ได้รับมอบหมาย (กรอกเป็น ค.ศ.)</label>
+            <input type="date" id="assignedDate">
+
+            <label>วันครบกำหนดส่ง (กรอกเป็น ค.ศ.)</label>
+            <input type="date" id="deadline">
+
+            <label>ระดับความยาก</label>
+            <select id="difficulty">
+                <option value="1">ง่าย</option>
+                <option value="2">ปานกลาง</option>
+                <option value="3">ยาก</option>
+            </select>
+
+            <button onclick="addSubject()">เพิ่มรายการ</button>
+        </div>
+
+        <h2>📋 รายการวางแผน</h2>
+        <ul id="subjectList"></ul>
+    </div>
+
+    <script src="../script/script.js"></script>
+</body>
+</html>
